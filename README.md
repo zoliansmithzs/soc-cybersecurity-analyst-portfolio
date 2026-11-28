@@ -33,7 +33,7 @@ These projects were completed in 2025 as part of the ScotiaRise Cyber Security A
 
 | Lab | Summary |
 |---|---|
-| [Ubuntu DNS Security Monitoring and Filtering Home Lab](projects/08-Ubuntu-DNS-Security-Home-Lab.pdf) | Built an Ubuntu Server VM running AdGuard Home, resolved a port 53 conflict, wrote a custom blocking rule and correlated command-line results with DNS query logs. Core functionality validated; hardening in progress. |
+| [Ubuntu DNS Security Monitoring and Filtering Home Lab](projects/08-DNS-Security-Home-Lab-Portfolio.pdf) | Built an Ubuntu Server VM running AdGuard Home, resolved a port 53 conflict, wrote a custom blocking rule and correlated command-line results with DNS query logs. Core functionality validated; hardening in progress. |
 
 ## SOC Training Labs
 
