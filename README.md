@@ -1,9 +1,6 @@
-# soc-cybersecurity-analyst-portfolio
-Aspiring SOC/Cybersecurity Analyst portfolio: security projects and SOC training write-ups.
-
 # Zolian Smith | SOC / Cybersecurity Analyst Portfolio
 
-Recent Computer Science graduate and aspiring SOC/Cybersecurity Analyst. This portfolio collects my security projects and SOC training labs.
+Recent Computer Science graduate and aspiring SOC/Cybersecurity Analyst. This portfolio collects my security projects, home labs and SOC training labs.
 
 ## About Me
 
@@ -15,8 +12,8 @@ Recent Computer Science graduate and aspiring SOC/Cybersecurity Analyst. This po
 
 ## Skills
 
-- **Security:** Vulnerability management, incident response, disaster recovery, risk assessment, security policy writing, log analysis (training labs), NIST CSF, ISO/IEC 27001, CVSS scoring
-- **Tools:** Tenable, Cisco Packet Tracer, LetsDefend
+- **Security:** Vulnerability management, incident response, disaster recovery, risk assessment, security policy writing, log analysis (training labs), DNS filtering and monitoring (home lab), NIST CSF, ISO/IEC 27001, CVSS scoring
+- **Tools:** Tenable, Cisco Packet Tracer, LetsDefend, Ubuntu Server, AdGuard Home, UTM, SSH
 - **Programming:** Python, SQL, C#, JavaScript, HTML, CSS
 
 ## Projects
@@ -32,6 +29,12 @@ These projects were completed in 2025 as part of the ScotiaRise Cyber Security A
 | [Disaster Recovery Playbook](projects/05-Disaster-Recovery-Playbook.pdf) | Wrote a 5-phase playbook (triage, investigation, eradication, recovery, post-incident) with a flowchart, tools, response roles and lessons learned |
 | [Cybersecurity Policy (Capstone)](projects/06-Cybersecurity-Policy-Capstone.pdf) | Authored a cybersecurity policy for a small business covering passwords, training, data protection, incident response, network security, remote work and enforcement, mapped to NIST CSF 2.0, with an employee awareness guide |
 
+## Home Labs
+
+| Lab | Summary |
+|---|---|
+| [Ubuntu DNS Security Monitoring and Filtering Home Lab](projects/08-Ubuntu-DNS-Security-Home-Lab.pdf) | Built an Ubuntu Server VM running AdGuard Home, resolved a port 53 conflict, wrote a custom blocking rule and correlated command-line results with DNS query logs. Core functionality validated; hardening in progress. |
+
 ## SOC Training Labs
 
 | Lab | Summary |
@@ -40,8 +43,9 @@ These projects were completed in 2025 as part of the ScotiaRise Cyber Security A
 
 ## Coming Next
 
-- More SOC investigation write-ups from my LetsDefend and TryHackMe training
+- Hardening the DNS lab (firewall review and stable addressing)
 - A Splunk home lab
+- More SOC investigation write-ups from my LetsDefend and TryHackMe training
 
 ## Contact
 
